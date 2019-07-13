@@ -40,7 +40,7 @@ git clone https://github.com/rectcircle/new-file-by-type.git
 
 ```json
 {
-	"new-file-by-type.global.templatePath": "clone下来的项目的template目录"
+  "new-file-by-type.global.templatePath": "clone下来的项目的template目录"
 }
 ```
 
@@ -107,66 +107,66 @@ git clone https://github.com/rectcircle/new-file-by-type.git
 
 ```json
 {
-	"name": "默认从key为`文件夹名.name`的i18n文件中读取",
-	"description": "默认从key为`文件夹名.description`的i18n文件中读取",
-	"version": "0.0.1",
-	"suffix": "",
-	"flat": false,
-	"renderComment": true,
-	"indent": "{{defaultConf.indent}}",
-	"user": "{{defaultConf.user}}",
-	"author": [
-		{
-			"name": "Rectcircle",
-			"homePage": "https://www.rectcircle.cn"
-		}
-	],
-	"placeHolder": "{{i18n('templateSelectPlaceHolder')}}",
-	"showHidden": false,
-	"targets": [{
-		"filepath": "{{ path.resolve(projectFolder, inputs.srcPath, inputs.filename + ( suffix ?  '.' + suffix : ''))}}",
-		"tplpath": "tpl",
-		"saveType": "override"
-	}],
-	"inputs": [
-		{
-			"type": "path",
-			"name": "srcPath",
-			"prompt": "{{i18n('inputs.srcPath.prompt')}}",
-			"placeHolder": "{{i18n('inputs.srcPath.placeHolder')}}",
-			"value": "{{helper.activeDirectoryRelativeBasePath(projectFolder)}}",
-			"suggest": {
-				"value": "src"
-			}
-		},
-		{
-			"type": "text",
-			"name": "filename",
-			"prompt": "{{i18n('inputs.filename.prompt')}}",
-			"placeHolder": "{{i18n('inputs.filename.placeHolder')}}",
-			"suggest": {
-				"selected": true,
-				"value": "main"
-			}
-		}
-	],
-	"comment": {
-		"copyright": "Copyright (c) {{year}}, {{user}}. All rights reserved.",
-		"dateFormat": "YYYY-MM-DD",
-		"startLine": "/**",
-		"lineHeader": " * ",
-		"endLine": " */",
-		"items": [
-			"{{comment.copyright}}",
-			"",
-			"@author {{user}}",
-			"@date {{date}}",
-			"@version {{version}}"
-		]
-	},
-	"match": {
-		"always": true
-	}
+  "name": "默认从key为`文件夹名.name`的i18n文件中读取",
+  "description": "默认从key为`文件夹名.description`的i18n文件中读取",
+  "version": "0.0.1",
+  "suffix": "",
+  "flat": false,
+  "renderComment": true,
+  "indent": "{{defaultConf.indent}}",
+  "user": "{{defaultConf.user}}",
+  "author": [
+    {
+      "name": "Rectcircle",
+      "homePage": "https://www.rectcircle.cn"
+    }
+  ],
+  "placeHolder": "{{i18n('templateSelectPlaceHolder')}}",
+  "showHidden": false,
+  "targets": [{
+    "filepath": "{{ path.resolve(projectFolder, inputs.srcPath, inputs.filename + ( suffix ?  '.' + suffix : ''))}}",
+    "tplpath": "tpl",
+    "saveType": "override"
+  }],
+  "inputs": [
+    {
+      "type": "path",
+      "name": "srcPath",
+      "prompt": "{{i18n('inputs.srcPath.prompt')}}",
+      "placeHolder": "{{i18n('inputs.srcPath.placeHolder')}}",
+      "value": "{{helper.activeDirectoryRelativeBasePath(projectFolder)}}",
+      "suggest": {
+        "value": "src"
+      }
+    },
+    {
+      "type": "text",
+      "name": "filename",
+      "prompt": "{{i18n('inputs.filename.prompt')}}",
+      "placeHolder": "{{i18n('inputs.filename.placeHolder')}}",
+      "suggest": {
+        "selected": true,
+        "value": "main"
+      }
+    }
+  ],
+  "comment": {
+    "copyright": "Copyright (c) {{year}}, {{user}}. All rights reserved.",
+    "dateFormat": "YYYY-MM-DD",
+    "startLine": "/**",
+    "lineHeader": " * ",
+    "endLine": " */",
+    "items": [
+      "{{comment.copyright}}",
+      "",
+      "@author {{user}}",
+      "@date {{date}}",
+      "@version {{version}}"
+    ]
+  },
+  "match": {
+    "always": true
+  }
 }
 ```
 
@@ -251,13 +251,13 @@ git clone https://github.com/rectcircle/new-file-by-type.git
 ```ts
 type CheckRule = (value: string) => string | undefined | Promise<string | undefined>;
 type Item = string | {
-							label: string;
-							description?: string;
-							detail?: string;
-							picked?: boolean;
-							alwaysShow?: boolean;
-							value: any;
-						}
+              label: string;
+              description?: string;
+              detail?: string;
+              picked?: boolean;
+              alwaysShow?: boolean;
+              value: any;
+            }
 ```
 
 #### path 路径选择器
@@ -342,7 +342,7 @@ path 类型的配置
 
 | key  | type   | 默认值                  | 描述   |
 | ---- | ------ | ----------------------- | ------ |
-| targets[].targetType | emun("file", "clipboard", "command", "browser") | "file"  | 	目标输出类型 |
+| targets[].targetType | emun("file", "clipboard", "command", "browser") | "file"  |   目标输出类型 |
 | targets[].filepath | string | "{{ path.resolve(projectFolder, inputs.srcPath, inputs.filename + ( suffix ?  '.' + suffix : ''))}}"  | target file path to generate（文件写入的目标路径） |
 | targets[].tplpath | string | "tpl" | template file path（模板文件的路径） |
 | targets[].tplcontent | string | "tpl" | template content, Priority is higher than tplpath（模板内容，比tplpath有更高的优先级） |
@@ -363,7 +363,7 @@ path 类型的配置
 
 ```jsonc
 {
-	"declaration" : "declaration.js"
+  "declaration" : "declaration.js"
 }
 ```
 
@@ -379,41 +379,41 @@ path 类型的配置
 // 使用  /*<...>*/这里是包裹的代码 /*<.../>*/ 包裹的代码，eval执行之前会被删除，用于测试时使用
 /*<...>*/
 const {
-	path,
-	fs,
-	os,
-	axios,
-	moment,
-	cheerio,
-	happyCoding,
-	happyCodingString,
-	language,
-	openedFilePaths,
-	defaultConf,
-	encoding,
-	useActive,
-	activeDirectory,
-	now,
-	year,
-	name,
-	description,
-	suffix,
-	flat,
-	indent,
-	user,
-	placeHolder,
-	targets,
-	version,
-	comment,
-	declaration,
-	customize,
-	Date,
-	projectFolder,
-	commentOutput,
-	inputs,
-	helper,
-	i18n,
-	checkRules,
+  path,
+  fs,
+  os,
+  axios,
+  moment,
+  cheerio,
+  happyCoding,
+  happyCodingString,
+  language,
+  openedFilePaths,
+  defaultConf,
+  encoding,
+  useActive,
+  activeDirectory,
+  now,
+  year,
+  name,
+  description,
+  suffix,
+  flat,
+  indent,
+  user,
+  placeHolder,
+  targets,
+  version,
+  comment,
+  declaration,
+  customize,
+  Date,
+  projectFolder,
+  commentOutput,
+  inputs,
+  helper,
+  i18n,
+  checkRules,
 } = require('../../../context');
 /*<.../>*/
 
@@ -425,33 +425,33 @@ const {
  * @param {(name: string, relative: string, extname: string) => string} 提取出数据如何使用的函数
  */
 declaration['nodeImports'] = function (targetPath, importPaths, toString) {
-	let result = [];
-	let targetDirPath = path.dirname(targetPath);
-	for (let p of importPaths) {
-		let importFullPath = path.resolve(projectFolder, p);
-		let filename = path.basename(p);
-		let extname = path.extname(filename);
-		filename = filename.replace(extname, '');
-		let relative = path.relative(targetDirPath, importFullPath);
-		if (!relative.startsWith('.')) {
-			relative = './' + relative;
-		}
-		relative = relative.replace(extname, '');
-		result.push(toString(filename, relative, extname));
-	}
-	if (result.length === 0) {
-		return '';
-	}
-	return result.join('\n') + '\n';
+  let result = [];
+  let targetDirPath = path.dirname(targetPath);
+  for (let p of importPaths) {
+    let importFullPath = path.resolve(projectFolder, p);
+    let filename = path.basename(p);
+    let extname = path.extname(filename);
+    filename = filename.replace(extname, '');
+    let relative = path.relative(targetDirPath, importFullPath);
+    if (!relative.startsWith('.')) {
+      relative = './' + relative;
+    }
+    relative = relative.replace(extname, '');
+    result.push(toString(filename, relative, extname));
+  }
+  if (result.length === 0) {
+    return '';
+  }
+  return result.join('\n') + '\n';
 };
 
 /*<...>*/
 async function test() {
-	const result = await declaration['nodeImports'](
-		'/a/b/project/src/test/test.js',
-		['/a/b/project/src/main.js', '/a/b/project/src/lib/util.js'],
-		(name, relative) => `import * as ${name} from '${relative}'`);
-	console.log(result)
+  const result = await declaration['nodeImports'](
+    '/a/b/project/src/test/test.js',
+    ['/a/b/project/src/main.js', '/a/b/project/src/lib/util.js'],
+    (name, relative) => `import * as ${name} from '${relative}'`);
+  console.log(result)
 }
 
 test();
