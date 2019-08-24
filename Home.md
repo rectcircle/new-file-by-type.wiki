@@ -1,1 +1,38 @@
-Welcome to the new-file-by-type wiki!
+## 目录
+
+### [快速开始](https://github.com/rectcircle/new-file-by-type)
+
+* [特性](https://github.com/rectcircle/new-file-by-type#特性)
+* [安装](https://github.com/rectcircle/new-file-by-type#安装)
+* [使用方式](https://github.com/rectcircle/new-file-by-type#使用方式)
+  * [本插件核心功能](https://github.com/rectcircle/new-file-by-type#本插件核心功能)
+    * [步骤](https://github.com/rectcircle/new-file-by-type#步骤)
+    * [特别说明](https://github.com/rectcircle/new-file-by-type#特别说明)
+    * [命令描述](https://github.com/rectcircle/new-file-by-type#命令描述)
+  * [本扩展支持的附加功能](https://github.com/rectcircle/new-file-by-type#本扩展支持的附加功能)
+* [计划支持的项目类型](https://github.com/rectcircle/new-file-by-type#计划支持的项目类型)
+* [扩展配置](https://github.com/rectcircle/new-file-by-type#扩展配置)
+* [Contribute](https://github.com/rectcircle/new-file-by-type#contribute)
+* [发行说明](https://github.com/rectcircle/new-file-by-type#发行说明)
+
+### [自定义模板](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate)
+
+* [配置流程](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#配置流程)
+* [模板目录组织结构](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#模板目录组织结构)
+  * [子目录](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#子目录)
+  * [名字空间](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#名字空间)
+  * [目录内容](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#目录内容)
+* [配置文件](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#配置文件)
+  * [小技巧](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#小技巧)
+  * [例子](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#例子)
+  * [基本配置项](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#基本配置项)
+  * [inputs 用户输入定义](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#inputs-用户输入定义)
+  * [targets 目标](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#targets-目标)
+  * [declaration 自定义声明文件](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#declaration-自定义声明文件)
+  * [I18n](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#i18n)
+* [模板引擎](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#模板引擎)
+  * [使用范围](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#使用范围)
+  * [内置模块](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#内置模块)
+  * [内置变量和函数](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#内置变量和函数)
+
+### [变更记录](https://github.com/rectcircle/new-file-by-type/blob/master/CHANGELOG.md)
