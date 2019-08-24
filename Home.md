@@ -36,3 +36,5 @@
   * [内置变量和函数](https://github.com/rectcircle/new-file-by-type/wiki/CustomTemplate#内置变量和函数)
 
 ### [变更记录](https://github.com/rectcircle/new-file-by-type/blob/master/CHANGELOG.md)
+
+### [测试记录](https://github.com/rectcircle/new-file-by-type/wiki/TestLog)
